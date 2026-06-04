@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/Users/vaibhavranghar/Desktop/Assignments/Founder-Vibe/backend/venv/bin/python3.12",
+  "python.analysis.extraPaths": [
+    "/Users/vaibhavranghar/Desktop/Assignments/Founder-Vibe/backend",
+    "/Users/vaibhavranghar/Desktop/Assignments/Founder-Vibe/backend/venv/lib/python3.12/site-packages"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/lead",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "name",
+              "value": "={{ $json.name }}"
+            },
+            {
+              "name": "email",
+              "value": "={{ $json.email }}"
+            },
+            {
+              "name": "phone",
+              "value": "={{ $json['phone no'] }}"
+            },
+            {
+              "name": "source",
+              "value": "={{ $json.source }}"
+            },
+            {
+              "name": "message",
+              "value": "={{ $json.message }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "797147d5-7c42-42d7-b6ed-a2b96c8569af",
+      "name": "Send Lead to Backend",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        144,
+        16
+      ]
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "value": "1xTa53eQeInGwl_bn9kse9So_VD9crn9jW63kgbMSyAM",
+          "mode": "list",
+          "cachedResultName": "n8n sheet",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1xTa53eQeInGwl_bn9kse9So_VD9crn9jW63kgbMSyAM/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1xTa53eQeInGwl_bn9kse9So_VD9crn9jW63kgbMSyAM/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "position": [
+        -128,
+        16
+      ],
+      "id": "f134c53c-03e8-4e7f-9c58-a3107f3866d1",
+      "name": "Google Sheets Trigger",
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "REYqmZSc8x29ZbVw",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chatId }}",
+        "text": "=\n**New Lead Notification:**\nName: {{ $('Send Lead to Backend').item.json.name }}\nEmail: {{ $('Send Lead to Backend').item.json.email }}\nPhone: {{ $('Send Lead to Backend').item.json.phone }}\nSource: {{ $('Send Lead to Backend').item.json.source }}\nLead Type: {{ $('Send Lead to Backend').item.json.classification }}\nLead Message: {{ $('Send Lead to Backend').item.json.message }}\nSuggested Reply: {{ $('Send Lead to Backend').item.json.suggested_reply }}\nContacted: {{ $('Send Lead to Backend').item.json.contacted ? \"Yes\":\"No\" }}\n",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        560,
+        16
+      ],
+      "id": "95d6a9cf-6f5e-4652-9ddc-357d1c770d41",
+      "name": "New Lead Notification By Bot",
+      "webhookId": "5ad80880-1980-48b5-b425-d0b348310593",
+      "credentials": {
+        "telegramApi": {
+          "id": "3Uo1SVTqxlmQWBss",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "https://api.telegram.org/bot8899020064:AAGkCZuw9K0k-oJujO156zgKYQ-S5f12kfg/getUpdates",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -128,
+        288
+      ],
+      "id": "7881a625-6529-4e52-9fc7-d08e67512785",
+      "name": "getChat_Ids_Available_To_Bot"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "8145ec55-8de8-47d5-8a43-3eaf8f17c654",
+              "name": "chatId",
+              "value": -1003903206484,
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        352,
+        16
+      ],
+      "id": "84c348d8-d6b2-4e87-a5f3-c9013dc0c54c",
+      "name": "Set_Chat_ID"
+    }
+  ],
+  "connections": {
+    "Send Lead to Backend": {
+      "main": [
+        [
+          {
+            "node": "Set_Chat_ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send Lead to Backend",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New Lead Notification By Bot": {
+      "main": [
+        []
+      ]
+    },
+    "Set_Chat_ID": {
+      "main": [
+        [
+          {
+            "node": "New Lead Notification By Bot",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+  }
+}

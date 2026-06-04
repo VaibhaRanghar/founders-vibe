@@ -1,0 +1,1076 @@
+[[
+  {
+    "ok": true,
+    "result": {
+      "message_id": 13,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544596,
+      "text": "New Lead Notification:\nName: Aarav Mehta\nEmail: aarav.mehta+leads@gmail.com\nPhone: +919812345678\nSource: websiteform\nLead Type: Hot\nLead Message: Hi! Saw your post on LinkedIn — we need help automating our customer onboarding workflow. Can we hop on a call this week? Budget is around 50k/month for the right partner.\nSuggested Reply: That's fantastic to hear! We'd be thrilled to discuss automating your customer onboarding workflow and a budget of $50k/month is very much aligned. I'm available for a call Tuesday or Wednesday afternoon; please let me know what time works best for you.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 48,
+          "length": 27,
+          "type": "email"
+        },
+        {
+          "offset": 83,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 112,
+          "length": 493,
+          "type": "italic"
+        },
+        {
+          "offset": 646,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 652,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 652,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 694,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 714,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 14,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544597,
+      "text": "New Lead Notification:\nName: Priya Sharma\nEmail: priya.sh@startupinc.co\nPhone: +918765432109\nSource: whatsapp\nLead Type: Warm\nLead Message: is your service free or paid? just exploring options for now\nSuggested Reply: Thanks for reaching out! Our service is paid, and we offer several flexible plans. I'd be happy to share details on pricing and features to help you explore your options further.\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 49,
+          "length": 22,
+          "type": "email"
+        },
+        {
+          "offset": 79,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 413,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 454,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 15,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544598,
+      "text": "New Lead Notification:\nName: Rohan Kapoor\nEmail: rkapoor@coldmail.in\nPhone: +917654321098\nSource: email\nLead Type: Warm\nLead Message: To Whom It May Concern, I came across your business and would like to know more about your offerings. Please send me a brochure at your earliest convenience.\nSuggested Reply: Thank you for your interest in our business! You can find our detailed brochure outlining all our offerings on our website here: Link to Brochure/Offerings Page. Please don't hesitate to reach out if you have any specific questions after reviewing it.\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 49,
+          "length": 19,
+          "type": "email"
+        },
+        {
+          "offset": 76,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 577,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 618,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 16,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544598,
+      "text": "New Lead Notification:\nName: Neha Patel\nEmail: neha@growth.io\nPhone: +916543210987\nSource: websiteform\nLead Type: Hot\nLead Message: Hey team — I'm building a Shopify store and I need an automation that posts orders to a Slack channel and tags products by category using AI. Saw your work with similar clients. Can you take this on? Need it live by end of month.\nSuggested Reply: Absolutely! We're excited about your Shopify automation project, especially with the AI product tagging and Slack integration. Let's schedule a quick call to discuss the end-of-month timeline and how we can bring this to life for you.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 47,
+          "length": 14,
+          "type": "email"
+        },
+        {
+          "offset": 69,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 98,
+          "length": 532,
+          "type": "italic"
+        },
+        {
+          "offset": 671,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 677,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 677,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 719,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 739,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 17,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544599,
+      "text": "New Lead Notification:\nName: Vikram Singh\nEmail: vsingh@gmail.com\nPhone: +915432109876\nSource: whatsapp\nLead Type: Cold\nLead Message: hello\nSuggested Reply: Hello! Thanks for reaching out. How can I assist you today?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 49,
+          "length": 16,
+          "type": "email"
+        },
+        {
+          "offset": 73,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 233,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 274,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 18,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544603,
+      "text": "New Lead Notification:\nName: Ananya Iyer\nEmail: ananya.iyer@bigcorp.com\nPhone: +914321098765\nSource: email\nLead Type: Hot\nLead Message: Hi, I'm the Ops Manager at a 200-person company. We're evaluating vendors for a 6-month engagement to streamline our internal ticketing and AI-assisted triage. Could you share case studies and a rough pricing range? Targeting RFP closure by mid-June.\nSuggested Reply: Thanks for reaching out! We'd be thrilled to help streamline your internal ticketing and AI-assisted triage. To provide the most relevant case studies and an accurate pricing range for your 6-month engagement before your mid-June RFP closure, would you be open to a quick call next week?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 48,
+          "length": 23,
+          "type": "email"
+        },
+        {
+          "offset": 79,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 708,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 749,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 19,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544604,
+      "text": "New Lead Notification:\nName: Karan Joshi\nEmail: karan@notasked.in\nPhone: +913210987654\nSource: websiteform\nLead Type: Cold\nLead Message: win iphone 15 click here [URL]\nSuggested Reply: Thank you for your message.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 48,
+          "length": 17,
+          "type": "email"
+        },
+        {
+          "offset": 73,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 102,
+          "length": 127,
+          "type": "italic"
+        },
+        {
+          "offset": 270,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 276,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 276,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 318,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 338,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 20,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544605,
+      "text": "New Lead Notification:\nName: Riya Desai\nEmail: riya.desai+founder@gmail.com\nPhone: +912109876543\nSource: whatsapp\nLead Type: Hot\nLead Message: hi, I run a small content studio. need help setting up a workflow that takes a YouTube video transcript and turns it into LinkedIn posts + Instagram carousels automatically. willing to pay one-time fee for setup. when can we talk?\nSuggested Reply: This sounds like a perfect project for us! We'd be thrilled to help you automate your YouTube content into LinkedIn posts and Instagram carousels. How does your calendar look for a brief chat to discuss the details and next steps?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 47,
+          "length": 28,
+          "type": "email"
+        },
+        {
+          "offset": 83,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 638,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 679,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 21,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544605,
+      "text": "New Lead Notification:\nName: Saurabh Reddy\nEmail: sreddy@quietcompany.co\nPhone: +911098765432\nSource: email\nLead Type: Cold\nLead Message: unsubscribe\nSuggested Reply: You have been unsubscribed from our mailing list. We're sorry to see you go!\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 50,
+          "length": 22,
+          "type": "email"
+        },
+        {
+          "offset": 80,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 260,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 301,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 22,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780544606,
+      "text": "New Lead Notification:\nName: Meera Nair\nEmail: meera@founderfriendly.com\nPhone: +919876543210\nSource: websiteform\nLead Type: Warm\nLead Message: Hey! Big fan of your content on automation. Just wanted to say hi and connect — no immediate project but happy to refer folks your way if anything comes up.\nSuggested Reply: Thanks so much for the kind words about our automation content! We appreciate you connecting and would be happy to share more resources or answer any questions you might have.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 47,
+          "length": 25,
+          "type": "email"
+        },
+        {
+          "offset": 80,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 109,
+          "length": 401,
+          "type": "italic"
+        },
+        {
+          "offset": 551,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 557,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 557,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 599,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 619,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  }
+],
+[
+  {
+    "ok": true,
+    "result": {
+      "message_id": 23,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546076,
+      "text": "New Lead Notification:\nName: Aarav Mehta\nEmail: aarav.mehta+leads@gmail.com\nPhone: +919812345678\nSource: websiteform\nLead Type: Hot\nLead Message: Hi! Saw your post on LinkedIn — we need help automating our customer onboarding workflow. Can we hop on a call this week? Budget is around 50k/month for the right partner.\nSuggested Reply: Absolutely, I'd be happy to discuss automating your customer onboarding workflow. Please share your availability this week so we can schedule a call.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 48,
+          "length": 27,
+          "type": "email"
+        },
+        {
+          "offset": 83,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 112,
+          "length": 389,
+          "type": "italic"
+        },
+        {
+          "offset": 542,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 548,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 548,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 590,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 610,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 24,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546077,
+      "text": "New Lead Notification:\nName: Priya Sharma\nEmail: priya.sh@startupinc.co\nPhone: +918765432109\nSource: whatsapp\nLead Type: Warm\nLead Message: is your service free or paid? just exploring options for now\nSuggested Reply: Our services are paid, offering customized automation solutions designed to fit your specific business needs. Would you be open to a brief call next week to discuss what you're exploring?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 49,
+          "length": 22,
+          "type": "email"
+        },
+        {
+          "offset": 79,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 422,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 463,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 25,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546078,
+      "text": "New Lead Notification:\nName: Rohan Kapoor\nEmail: rkapoor@coldmail.in\nPhone: +917654321098\nSource: email\nLead Type: Warm\nLead Message: To Whom It May Concern, I came across your business and would like to know more about your offerings. Please send me a brochure at your earliest convenience.\nSuggested Reply: Thanks for your interest! We offer a range of tailored automation solutions rather than a generic brochure. To best understand your needs and share relevant information, would you be open to a brief call next week?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 49,
+          "length": 19,
+          "type": "email"
+        },
+        {
+          "offset": 76,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 540,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 581,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 26,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546079,
+      "text": "New Lead Notification:\nName: Neha Patel\nEmail: neha@growth.io\nPhone: +916543210987\nSource: websiteform\nLead Type: Hot\nLead Message: Hey team — I'm building a Shopify store and I need an automation that posts orders to a Slack channel and tags products by category using AI. Saw your work with similar clients. Can you take this on? Need it live by end of month.\nSuggested Reply: We absolutely can help automate your Shopify orders to Slack and implement AI product tagging. Let's schedule a quick call this week to discuss your specific requirements and timeline. What day/time works best for you?\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 47,
+          "length": 14,
+          "type": "email"
+        },
+        {
+          "offset": 69,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 98,
+          "length": 516,
+          "type": "italic"
+        },
+        {
+          "offset": 655,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 661,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 661,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 703,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 723,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 27,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546081,
+      "text": "New Lead Notification:\nName: Vikram Singh\nEmail: vsingh@gmail.com\nPhone: +915432109876\nSource: whatsapp\nLead Type: Cold\nLead Message: hello\nSuggested Reply: Hi there! How can I help you today?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 49,
+          "length": 16,
+          "type": "email"
+        },
+        {
+          "offset": 73,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 209,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 250,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 28,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546082,
+      "text": "New Lead Notification:\nName: Ananya Iyer\nEmail: ananya.iyer@bigcorp.com\nPhone: +914321098765\nSource: email\nLead Type: Hot\nLead Message: Hi, I'm the Ops Manager at a 200-person company. We're evaluating vendors for a 6-month engagement to streamline our internal ticketing and AI-assisted triage. Could you share case studies and a rough pricing range? Targeting RFP closure by mid-June.\nSuggested Reply: Your project to streamline internal ticketing and implement AI-assisted triage aligns perfectly with our expertise. Let's schedule a brief call this week to discuss your specific needs, review relevant case studies, and outline how we can meet your mid-June RFP timeline.\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 48,
+          "length": 23,
+          "type": "email"
+        },
+        {
+          "offset": 79,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 692,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 733,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 29,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546084,
+      "text": "New Lead Notification:\nName: Karan Joshi\nEmail: karan@notasked.in\nPhone: +913210987654\nSource: websiteform\nLead Type: Cold\nLead Message: win iphone 15 click here [URL]\nSuggested Reply: We specialize in automation solutions; please let us know if you have any relevant needs.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 48,
+          "length": 17,
+          "type": "email"
+        },
+        {
+          "offset": 73,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 102,
+          "length": 189,
+          "type": "italic"
+        },
+        {
+          "offset": 332,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 338,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 338,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 380,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 400,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 30,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546085,
+      "text": "New Lead Notification:\nName: Riya Desai\nEmail: riya.desai+founder@gmail.com\nPhone: +912109876543\nSource: whatsapp\nLead Type: Hot\nLead Message: hi, I run a small content studio. need help setting up a workflow that takes a YouTube video transcript and turns it into LinkedIn posts + Instagram carousels automatically. willing to pay one-time fee for setup. when can we talk?\nSuggested Reply: I understand you're looking to automate content repurposing from YouTube transcripts to LinkedIn and Instagram for your studio. We can certainly help you set up that workflow. When would be a good time for a brief call this week to discuss details?\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 47,
+          "length": 28,
+          "type": "email"
+        },
+        {
+          "offset": 83,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 656,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 697,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 31,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546086,
+      "text": "New Lead Notification:\nName: Saurabh Reddy\nEmail: sreddy@quietcompany.co\nPhone: +911098765432\nSource: email\nLead Type: Cold\nLead Message: unsubscribe\nSuggested Reply: Understood, you have been unsubscribed from our emails.\nContacted: No\n\n\nThis message was sent automatically with n8n",
+      "entities": [
+        {
+          "offset": 50,
+          "length": 22,
+          "type": "email"
+        },
+        {
+          "offset": 80,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 239,
+          "length": 41,
+          "type": "italic"
+        },
+        {
+          "offset": 280,
+          "length": 3,
+          "type": "text_link",
+          "url": "https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  },
+  {
+    "ok": true,
+    "result": {
+      "message_id": 32,
+      "from": {
+        "id": 8899020064,
+        "is_bot": true,
+        "first_name": "Founder's Vibe",
+        "username": "founders_vibebot"
+      },
+      "chat": {
+        "id": -1003903206484,
+        "title": "Testing",
+        "is_forum": true,
+        "type": "supergroup"
+      },
+      "date": 1780546086,
+      "text": "New Lead Notification:\nName: Meera Nair\nEmail: meera@founderfriendly.com\nPhone: +919876543210\nSource: websiteform\nLead Type: Cold\nLead Message: Hey! Big fan of your content on automation. Just wanted to say hi and connect — no immediate project but happy to refer folks your way if anything comes up.\nSuggested Reply: Thanks for the kind words and for connecting! We appreciate you thinking of us for referrals.\nContacted: No\n\n\nThis message was sent automatically with [n8n](https://n8n.io/?utmsource=n8n-internal&utmmedium=poweredby&utmcampaign=n8n-nodes-base.telegram09e1a7ad6a8da5bed67c87b62e501c19730e65e982e6b0329db2cadb5ce3ca8a)",
+      "entities": [
+        {
+          "offset": 47,
+          "length": 25,
+          "type": "email"
+        },
+        {
+          "offset": 80,
+          "length": 13,
+          "type": "phone_number"
+        },
+        {
+          "offset": 109,
+          "length": 319,
+          "type": "italic"
+        },
+        {
+          "offset": 469,
+          "length": 6,
+          "type": "italic"
+        },
+        {
+          "offset": 475,
+          "length": 158,
+          "type": "url"
+        },
+        {
+          "offset": 475,
+          "length": 19,
+          "type": "italic"
+        },
+        {
+          "offset": 517,
+          "length": 14,
+          "type": "italic"
+        },
+        {
+          "offset": 537,
+          "length": 32,
+          "type": "italic"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      }
+    }
+  }
+]]
