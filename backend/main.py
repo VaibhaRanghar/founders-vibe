@@ -1,4 +1,5 @@
 import csv
+import time
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -56,12 +57,14 @@ def mark_lead_contacted(lead_id: int):
 
 @app.post("/leads/bulk")
 def bulk_import(csv_path: str = "../sample_leads.csv"):
-    """Load leads from a CSV file — useful for seeding initial data."""
+    """Load leads from a CSV file. Waits 13s between calls to stay within free tier (5 RPM)."""
     imported = []
     try:
         with open(csv_path, newline="", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
+            rows = list(csv.DictReader(f))
+            total = len(rows)
+            for i, row in enumerate(rows):
+                print(f"Classifying lead {i+1}/{total}: {row['name']}...")
                 classification, suggested_reply = classify_lead(row["message"])
                 lead_id = insert_lead(
                     row["name"], row["email"], row.get("phone"),
@@ -69,6 +72,12 @@ def bulk_import(csv_path: str = "../sample_leads.csv"):
                     classification, suggested_reply
                 )
                 imported.append(lead_id)
+
+                # wait between calls to avoid rate limiting (5 RPM free tier)
+                if i < total - 1:
+                    time.sleep(13)
+
     except FileNotFoundError:
         raise HTTPException(status_code=404, detail=f"CSV file not found: {csv_path}")
     return {"imported": len(imported), "ids": imported}
+

@@ -1,12 +1,13 @@
 import os
 import json
+import time
 import google.generativeai as genai
 from dotenv import load_dotenv
 
 load_dotenv()
 genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
-model = genai.GenerativeModel("gemini-2.5-flash")
+model = genai.GenerativeModel("gemini-3.1-flash-lite")
 
 PROMPT_TEMPLATE = """You are a sales assistant at an automation agency. Your goal is to convert leads into customers.
 
@@ -31,24 +32,36 @@ Message: "{message}"
 
 Respond with only valid JSON. No markdown, no explanation."""
 
+FALLBACK = ("Warm", "Thanks for reaching out! We'll get back to you soon.")
+
 
 def classify_lead(message):
     prompt = PROMPT_TEMPLATE.format(message=message)
 
-    try:
-        response = model.generate_content(prompt)
-        result = json.loads(response.text.strip())
-        print("\n\n\nLLM Result:", result)
-        # make sure we got what we expected
-        classification = result.get("classification", "Warm")
-        suggested_reply = result.get("suggested_reply", "Thanks for reaching out! We'll get back to you soon.")
+    # retry up to 3 times with 15s wait — free tier is 5 RPM
+    for attempt in range(3):
+        try:
+            response = model.generate_content(prompt)
+            result = json.loads(response.text.strip())
+            print("\n\n\nLLM Result:", result)
 
-        if classification not in ("Hot", "Warm", "Cold"):
-            classification = "Warm"
+            classification = result.get("classification", "Warm")
+            suggested_reply = result.get("suggested_reply", FALLBACK[1])
 
-        return classification, suggested_reply
+            if classification not in ("Hot", "Warm", "Cold"):
+                classification = "Warm"
 
-    except Exception as e:
-        # don't crash the whole request if the LLM fails
-        print(f"LLM call failed: {e}")
-        return "Warm", "Thanks for reaching out! We'll get back to you soon."
+            return classification, suggested_reply
+
+        except Exception as e:
+            error_msg = str(e).lower()
+            is_rate_limit = "429" in error_msg or "resource" in error_msg or "quota" in error_msg
+
+            if is_rate_limit and attempt < 2:
+                wait = 15 * (attempt + 1)
+                print(f"Rate limited, waiting {wait}s before retry {attempt + 2}/3...")
+                time.sleep(wait)
+            else:
+                print(f"LLM call failed: {e}")
+                return FALLBACK
+

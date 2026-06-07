@@ -113,7 +113,7 @@
     },
     {
       "parameters": {
-        "url": "https://api.telegram.org/bot8899020064:AAGkCZuw9K0k-oJujO156zgKYQ-S5f12kfg/getUpdates",
+        "url": "https://api.telegram.org/bot<BOT_ACCESS_TOKEN>/getUpdates",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",
